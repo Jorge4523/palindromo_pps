@@ -1,0 +1,2 @@
+# Este proyecto utiliza únicamente la librería estándar de Python 3 (unicodedata y unittest).
+# No requiere dependencias externas de PyPI.
